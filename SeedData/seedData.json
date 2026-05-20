@@ -1,0 +1,104 @@
+﻿{
+  "categories": [
+    {
+      "MaTheLoai": "TL001",
+      "TenTheLoai": "Hành động"
+    },
+    {
+      "MaTheLoai": "TL002",
+      "TenTheLoai": "Kinh dị"
+    }
+  ],
+
+  "rooms": [
+    {
+      "MaPhong": "P001",
+      "TenPhong": "Phòng 1",
+      "TongSoGhe": 20
+    },
+    {
+      "MaPhong": "P002",
+      "TenPhong": "Phòng 2",
+      "TongSoGhe": 18
+    }
+  ],
+
+  "movies": [
+    {
+      "MaPhim": "M001",
+      "TenPhim": "Avengers",
+      "HinhAnh": "avenger.jpg",
+      "NgayDang": "2026-01-01T00:00:00",
+      "TuNgay": "2026-01-01",
+      "DenNgay": "2026-02-01",
+      "DienVien": "Robert Downey Jr",
+      "DaoDien": "Marvel",
+      "Hang": "Disney",
+      "ThoiLuong": 180,
+      "PhienBan": 1,
+      "Trailer": "https://youtube.com",
+      "NoiDung": "Movie content"
+    }
+  ],
+
+  "showtimes": [
+    {
+      "MaXuatChieu": "XC001",
+      "MaPhim": "M001",
+      "PhongChieu": "P001",
+      "XuatChieu": "09:00:00"
+    },
+    {
+      "MaXuatChieu": "XC002",
+      "MaPhim": "M001",
+      "PhongChieu": "P001",
+      "XuatChieu": "13:30:00"
+    },
+    {
+      "MaXuatChieu": "XC003",
+      "MaPhim": "M001",
+      "PhongChieu": "P002",
+      "XuatChieu": "18:45:00"
+    }
+  ],
+
+  "showtimeDetails": [],
+
+  "vouchers": [
+    {
+      "MaKhuyenMai": "KM001",
+      "TenKhuyenMai": "Giảm 20%",
+      "HinhAnh": "voucher-20.jpg",
+      "TuNgay": "2026-01-01",
+      "DenNgay": "2026-12-31",
+      "GiamGiaVe": 20,
+      "NoiDung": "Áp dụng cho tất cả suất chiếu"
+    },
+    {
+      "MaKhuyenMai": "KM002",
+      "TenKhuyenMai": "Giảm 50%",
+      "HinhAnh": "voucher-50.jpg",
+      "TuNgay": "2026-06-01",
+      "DenNgay": "2026-06-30",
+      "GiamGiaVe": 50,
+      "NoiDung": "Chỉ áp dụng tháng 6"
+    }
+  ],
+
+  "accounts": [
+    {
+      "TaiKhoan": "admin",
+      "MatKhau": "a",
+      "HoTen": "Admin",
+      "CapDo": 3,
+      "TrangThai": true
+    },
+    {
+      "TaiKhoan": "staff",
+      "MatKhau": "a",
+      "HoTen": "Staff",
+      "CapDo": 2,
+      "TrangThai": true
+    }
+  ]
+}
